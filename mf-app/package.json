@@ -64,6 +64,9 @@
     "product",
     "list",
     "apps/*",
-    "shared"
+    "shared",
+    "styles",
+    "ui",
+    "libs"
   ]
 }
