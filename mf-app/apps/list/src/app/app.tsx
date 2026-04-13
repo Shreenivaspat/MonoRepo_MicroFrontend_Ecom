@@ -1,11 +1,16 @@
-import NxWelcome from './nx-welcome';
+import { useDispatch } from "react-redux";
+import { addToCart } from "@mf-app/shared";
+import { Button } from "@mf-app/ui";
 
-export function App() {
+export default function ListPage() {
+  const dispatch = useDispatch();
+
   return (
     <div>
-      <NxWelcome title="list" />
+      <h2>List Page</h2>
+      <Button onClick={() => dispatch(addToCart())}>
+        Add to Cart
+      </Button>
     </div>
   );
 }
-
-export default App;

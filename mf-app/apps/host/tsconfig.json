@@ -1,19 +1,30 @@
+// {
+//   "files": [],
+//   "include": [],
+  
+//   "references": [
+//     {
+//       "path": "./tsconfig.app.json"
+//     },
+//     {
+//       "path": "./tsconfig.spec.json"
+//     }
+//   ],
+//   "extends": "../../tsconfig.base.json",
+//   "compilerOptions": {
+//     "ignoreDeprecations": "6.0"
+//   }
+// }
+
 {
   "files": [],
   "include": [],
   "references": [
-    {
-      "path": "./tsconfig.app.json"
-    },
-    {
-      "path": "./tsconfig.spec.json"
-    },
-    {
-      "path": "../../product"
-    },
-    {
-      "path": "../../list"
-    }
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.spec.json" }
   ],
-  "extends": "../../tsconfig.base.json"
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "ignoreDeprecations": "5.0"
+  }
 }

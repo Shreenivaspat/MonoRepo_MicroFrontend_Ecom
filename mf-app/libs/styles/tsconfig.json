@@ -1,0 +1,25 @@
+// {
+//   "files": [],
+//   "include": [],
+//   "references": [
+//     {
+//       "path": "./tsconfig.lib.json"
+//     }
+//   ],
+//   "extends": "../tsconfig.base.json"
+// }
+
+
+{
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "./tsconfig.lib.json"
+    }
+  ],
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "ignoreDeprecations": "5.0"
+  }
+}

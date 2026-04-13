@@ -4,25 +4,25 @@
   "files": [],
   "references": [
     {
-      "path": "./host"
+      "path": "./apps/host"
     },
     {
-      "path": "./product"
+      "path": "./apps/product"
     },
     {
-      "path": "./list"
+      "path": "./apps/list"
     },
     {
-      "path": "./shared"
+      "path": "./libs/shared"
     },
     {
-      "path": "./styles"
+      "path": "./libs/styles"
     },
     {
-      "path": "./ui"
+      "path": "./libs/ui"
     },
-    {
-      "path": "./libs"
-    }
+    // {
+    //   "path": "./libs"
+    // }
   ]
 }

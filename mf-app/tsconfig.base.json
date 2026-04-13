@@ -17,6 +17,13 @@
     "strict": true,
     "target": "es2022",
     "customConditions": ["@org/source"],
-    "baseUrl": "."
+    "baseUrl": ".",
+
+   "paths": {
+      "@mf-app/shared": ["libs/shared/src/index.ts"],
+      "@mf-app/ui": ["libs/ui/src/index.ts"],
+      "@mf-app/styles": ["libs/styles/src/index.ts"]
+    }
+    
   }
 }
