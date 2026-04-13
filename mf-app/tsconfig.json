@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./host"
+    },
+    {
+      "path": "./product"
+    },
+    {
+      "path": "./list"
+    },
+    {
+      "path": "./shared"
+    }
+  ]
+}
